@@ -1,3 +1,6 @@
+#Collabaration project
+my first collaboration project doing freelancing 
+
 # star-colours-frontend
 Frontend for Star Colours Coating
 # React + Vite
